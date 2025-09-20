@@ -1,0 +1,116 @@
+.marvels_logo{
+    height: 100%;
+    width: 100%;
+}
+.logo{
+    font-size: 38px;
+    font-weight:900;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+.info:hover {
+    /* box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.7); */
+    color:red;
+    transition: box-shadow 0.4s;
+}
+body:active {
+    background-color: #f0f8ff;
+    transition: background-color 0.3s;
+}
+.m-text:hover{
+    color:red;
+    transition: color 0.4s;
+}
+.info{
+    font-size: 15px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+}
+
+.exit{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-size: 10vw;
+    letter-spacing: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.M-text:hover{
+    background-image: url('../images/heroes/one.jpg');
+    transition: background-image 0.4s;
+    background-size: cover;
+    background-position: center;
+
+
+}
+body.M-text-hover {
+    background-image: url('../images/heroes/one.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.A-text:hover{
+    background-image: url('../images/heroes/two.jpg');
+    transition: background-image 0.4s;
+    background-size: cover;
+    background-position: center;
+
+}
+body.A-text-hover {
+    background-image: url('../images/heroes/two.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.R-text:hover{
+    background-image: url('../images/heroes/three.jpg');
+    transition: background-image 0.4s;
+    background-size: cover;
+    background-position: center;
+
+}
+body.R-text-hover {
+    background-image: url('../images/heroes/three.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.V-text:hover{
+    background-image: url('../images/heroes/four.jpg');
+    transition: background-image 0.4s;
+    background-size: cover;
+    background-position: center;
+
+}
+body.V-text-hover {
+    background-image: url('../images/heroes/four.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.E-text:hover{
+    background-image: url('../images/heroes/five.jpg');
+    transition: background-image 0.4s;
+    background-size: cover;
+    background-position: center;
+
+}
+body.E-text-hover {
+    background-image: url('../images/heroes/five.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.L-text:hover{
+    background-image: url('../images/heroes/six.jpg');
+    transition: background-image 0.4s;
+    background-size: cover;
+    background-position: center;
+
+}
+body.L-text-hover {
+    background-image: url('../images/heroes/six.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
